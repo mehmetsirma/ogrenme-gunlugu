@@ -1,9 +1,12 @@
 # C++ if-else Koşul Yapıları
 
-Programlama dersinde öğrendiğim if-else yapısı, bir koşulun doğru (true) ya da yanlış (false) olmasına göre farklı kod bloklarını çalıştırmak için kullanılır.
+## Nerede karşılaştım?
+Programlama dersinde kullanıcıdan alınan veriye veya bir not değerine göre farklı sonuçlar yazdırmamız gereken bir uygulama yaparken if-else koşul yapılarıyla karşılaştım.
 
-## Temel Kullanım
+## Ne öğrendim?
+if-else yapısı, belirtilen koşulun doğru (true) ya da yanlış (false) olmasına göre programın akışını yönlendirir. İlk koşul sağlanmazsa else if ile başka koşullar kontrol edilir, hiçbir koşul sağlanmazsa else bloğu çalışır.
 
+## Örnek
 ```cpp
 #include <iostream>
 using namespace std;
@@ -21,7 +24,5 @@ int main() {
 }
 ```
 
-## Kısa Özet
-* if: Belirtilen koşul doğruysa çalışır.
-* else if: İlk koşul yanlışsa yeni bir koşul kontrol etmek için kullanılır.
-* else: Hiçbir koşul sağlanmadığında çalışır.
+## Kaynak
+[C++ Conditions and If Statements - W3Schools](https://www.w3schools.com/cpp/cpp_conditions.asp)

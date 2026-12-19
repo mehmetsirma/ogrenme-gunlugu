@@ -6,4 +6,4 @@ Bu depoyu programlama dersinde öğrendiğim konuları daha iyi kavramak ve kıs
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
-| 2026-12-20 | C++ if-else Koşul Yapıları | [if-else-kosullari.md](notlar/if-else-kosullari.md) |
+| 20.12.2026 | C++ if-else Koşul Yapıları | [notlar/if-else-kosullari.md](notlar/if-else-kosullari.md) |
